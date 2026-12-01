@@ -19,9 +19,3 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-
-# --
-# TODO: swap this for whatever license fits your paper/journal's requirements.
-# MIT is a reasonable default for the CODE. For the DATA on Zenodo, a
-# CC-BY-4.0 license (selectable directly in the Zenodo upload form) is the
-# common convention.

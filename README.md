@@ -89,12 +89,7 @@ exact pinned `optimpv` (PyPI) version you used, for reproducibility.
 
 ## Citation
 
-TODO - add paper citation once published, and the Zenodo DOI (Zenodo
-mints one automatically for the data archive; you can also link a GitHub
-release of this code repo to Zenodo to get a DOI for the code itself, via
-https://zenodo.org/account/settings/github/).
-
+TODO - add paper citation once published, and the Zenodo DOI.
 ## License
 
-Code: MIT (see `LICENSE`). Data archived on Zenodo: CC-BY-4.0 (set this in
-the Zenodo upload form).
+Code: MIT (see `LICENSE`). Data archived on Zenodo: CC-BY-4.0
